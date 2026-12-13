@@ -5,13 +5,14 @@ category: conferences
 permalink: /publication/2025-06-01-ipsum-lorem-all-you-need
 excerpt: 'This paper introduces a novel approach to simplifying LLM architectures, demonstrating that Ipsum Lorem techniques can achieve competitive performance with reduced computational costs.'
 date: 2025-06-01
-venue: 'Accepted at COML 2025 - Conference on Machine Learning (Oral Presentation)'
+venue: 'Accepted at COML 2025 - Conference on Machine Learning'
+presentation: 'Oral Presentation'
 slidesurl: 'http://yourwebsite.com/files/slides-ipsum-lorem.pdf'
 paperurl: 'https://openreview.net/forum?id=example123'
 bibtexurl: 'http://yourwebsite.com/files/bibtex-ipsum-lorem.bib'
 codeurl: 'https://github.com/ramdestroyerrouse/ipsum-lorem-all-you-need'
 code_status: 'Released'
-citation: 'John Smith, et al. (2025). "Ipsum Lorem is all you need." <i>Accepted at COML 2025 - Conference on Machine Learning (Oral Presentation)</i>.'
+citation: 'John Smith, et al. (2025). "Ipsum Lorem is all you need." <i>Accepted at COML 2025 - Conference on Machine Learning</i>.'
 ---
 
 **Acceptance:** Accepted at COML 2025 and selected for an oral presentation.
