@@ -33,7 +33,7 @@
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}
     </h2>
-    
+
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
@@ -51,11 +51,11 @@
     {% elsif post.excerpt and site.read_more == 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
-    
+
     {% if post.citation %}
       <p>Recommended citation: {{ post.citation }}</p>
     {% endif %}
-    
+
     {% if post.paperurl or post.slidesurl or post.bibtexurl or post.codeurl %}
       <p>
         {% if post.paperurl %}
@@ -74,6 +74,10 @@
           <a href="{{ post.codeurl }}">GitHub</a>
         {% endif %}
       </p>
+    {% endif %}
+
+    {% if post.code_status %}
+      <p class="page__meta">Code status: {{ post.code_status }}</p>
     {% endif %}
 
   </article>
