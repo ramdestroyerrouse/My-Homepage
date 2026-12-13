@@ -9,5 +9,8 @@ venue: 'Advances in Neural Information Processing Systems 37 (NeurIPS 2024)'
 slidesurl: 'http://yourwebsite.com/files/slides-ethical-llms.pdf'
 paperurl: 'http://yourwebsite.com/files/paper-ethical-llms.pdf'
 bibtexurl: 'http://yourwebsite.com/files/bibtex-ethical-llms.bib'
+code_status: 'Not open-sourced'
 citation: 'John Smith, et al. (2025). "Ethical Considerations in Deploying LLMs for Real-World Applications." <i>Advances in Neural Information Processing Systems 37 (NeurIPS 2024)</i>.'
 ---
+
+**Code availability:** Not open-sourced; no public repository is available on GitHub.
